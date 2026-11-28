@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: sokoban-workbench:latest
+    container_name: sokoban-workbench
+    ports:
+      - "8080:80"
+    restart: unless-stopped
